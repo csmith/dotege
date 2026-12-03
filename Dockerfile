@@ -8,7 +8,7 @@ RUN set -eux; \
     mkdir /notices; \
     go tool gocredits . > /notices/CREDITS;
 
-FROM ghcr.io/greboid/dockerbase/nonroot:1.20261022.0
+FROM ghcr.io/greboid/dockerbase/nonroot:1.20261105.0
 COPY --from=build /go/bin/dotege /dotege
 COPY --from=build /notices /notices
 COPY templates /templates
