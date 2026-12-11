@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.4.5 - 2026-12-11
+
+- Update to Go 1.27.5 (GO-2026-7051, CVE-2026-97044)
+- Dependency updates
+
 ## 2.4.4 - 2026-11-24
 
 - Fix GO-2026-6974 by updating OpenTelemetry to 1.47.0
