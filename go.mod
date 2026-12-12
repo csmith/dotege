@@ -13,7 +13,7 @@ require (
 require (
 	github.com/csmith/envflag/v2 v2.0.0
 	github.com/moby/moby/api v1.57.0
-	github.com/moby/moby/client v0.6.2
+	github.com/moby/moby/client v0.6.3
 	github.com/stretchr/testify v1.12.1
 )
 
